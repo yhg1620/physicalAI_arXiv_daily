@@ -1,4 +1,4 @@
-## Updated on 2026.11.29
+## Updated on 2026.11.30
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -19,6 +19,26 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-27**|**Earth to Moon Bilateral Teleoperation for Lunar Assembly: A Unified Framework for Shared Autonomy, Skill Learning, and Telepresence**|Christian Ott Team|[2611.37248](http://arxiv.org/abs/2611.37248)|null|
+|**2026-11-27**|**Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models**|Biwei Huang Team|[2611.37247](http://arxiv.org/abs/2611.37247)|null|
+|**2026-11-27**|**Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation**|Luca Franco Team|[2611.37211](http://arxiv.org/abs/2611.37211)|null|
+|**2026-11-27**|**TEEM: Task-Guided Event Evidence Memory for Long-Horizon Manipulation**|Wei Cao Team|[2611.37109](http://arxiv.org/abs/2611.37109)|null|
+|**2026-11-27**|**Hand2Robot: An End-user Friendly Demonstration Collection Framework to Facilitate Home Deployment of Imitation Learning**|Momotaz Begum Team|[2611.36978](http://arxiv.org/abs/2611.36978)|null|
+|**2026-11-27**|**Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes**|Byonghyo Shim Team|[2611.36923](http://arxiv.org/abs/2611.36923)|**[link](https://lee-su-yun.github.io/DiVE/)**|
+|**2026-11-27**|**GROW: Grounding with Long-Term Awareness for Skill-Incremental Robotic Manipulation**|Tatsuya Harada Team|[2611.36825](http://arxiv.org/abs/2611.36825)|null|
+|**2026-11-27**|**SAGE-3D: Semantic-Aware 3D Representations for Generalizable Vision-Language-Action Models**|Ning Ding Team|[2611.36815](http://arxiv.org/abs/2611.36815)|**[link](https://sage3d-vla.github.io/)**|
+|**2026-11-27**|**SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models**|Mubarak Shah Team|[2611.36798](http://arxiv.org/abs/2611.36798)|null|
+|**2026-11-27**|**SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence**|Dongzhan Zhou Team|[2611.36784](http://arxiv.org/abs/2611.36784)|**[link](https://rui-li023.github.io/scigenesis-site)**|
+|**2026-11-27**|**Stability-Certified Imitation Learning for Boundary Control of Reaction--Diffusion PDEs**|Gustavo de Andrade Team|[2611.36755](http://arxiv.org/abs/2611.36755)|null|
+|**2026-11-26**|**MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies**|Nima Fazeli Team|[2611.36715](http://arxiv.org/abs/2611.36715)|null|
+|**2026-11-26**|**The Right Kind of Wrong: Counterfactual Data for Reward Learning in Manipulation**|Homanga Bharadhwaj Team|[2611.36563](http://arxiv.org/abs/2611.36563)|null|
+|**2026-11-26**|**HandQuery: Dense Vertex Queries for Multi-View 4D Hand Reconstruction**|Renjing Xu Team|[2611.36369](http://arxiv.org/abs/2611.36369)|**[link](https://reconworldlab.github.io/handquery/)**|
+|**2026-11-26**|**ChangeWAM: Bidirectional Change Guidance for World-Action Models**|Haoyu Guo Team|[2611.36356](http://arxiv.org/abs/2611.36356)|null|
+|**2026-11-26**|**Ternary Vision Encoders Without the Straight-Through Estimator: Toward Onboard Robot Perception**|Akshat Bhalani Team|[2611.36328](http://arxiv.org/abs/2611.36328)|null|
+|**2026-11-26**|**Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling**|Houqiang Li Team|[2611.36219](http://arxiv.org/abs/2611.36219)|null|
+|**2026-11-26**|**Training Humans to Teach Robots: Upskilling, Transfer and Retention of Visuomotor Demonstration Skills**|Matthew Howard Team|[2611.36212](http://arxiv.org/abs/2611.36212)|null|
+|**2026-11-26**|**RoboField: Unstructured Scene Generation and Task-Adaptive Simulation**|Ke Liu Team|[2611.36161](http://arxiv.org/abs/2611.36161)|**[link](http://www.liukepku.com/robofield/index.html)**|
+|**2026-11-26**|**TrailBlazer-R: Speculative Decoding for Autoregressive Vision-Language-Action Models in Robotics**|Chun Jason Xue Team|[2611.36064](http://arxiv.org/abs/2611.36064)|null|
 |**2026-11-25**|**SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator**|Shengjin Wang Team|[2611.34750](http://arxiv.org/abs/2611.34750)|null|
 |**2026-11-25**|**ELMO: Emergent Representations In Imitation Learning Via Dynamic Hierarchical Action Chunking**|Igor Gilitschenski Team|[2611.34741](http://arxiv.org/abs/2611.34741)|null|
 |**2026-11-25**|**Provably Efficient Concave Utility Reinforcement Learning with Linear Function Approximation**|Sharan Vaswani Team|[2611.34678](http://arxiv.org/abs/2611.34678)|null|
@@ -4190,12 +4210,32 @@
 |**2018-10-09**|**Robustness via Retrying: Closed-Loop Robotic Manipulation with Self-Supervised Learning**|Chelsea Finn Team|[1810.03043](http://arxiv.org/abs/1810.03043)|null|
 |**2017-10-27**|**Learning Robotic Manipulation of Granular Media**|Sergey Levine Team|[1709.02833](http://arxiv.org/abs/1709.02833)|null|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
 ## VLM
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-27**|**TARS: Extending Reinforcement Learning Gains to the Long Tail under Limited Data for Domain-Specific Visual Recognition**|Yong Man Ro Team|[2611.37281](http://arxiv.org/abs/2611.37281)|null|
+|**2026-11-27**|**PRFT: Prefix Rejection Fine-Tuning for Multimodal Reasoning Distillation**|Mike Zheng Team|[2611.37223](http://arxiv.org/abs/2611.37223)|null|
+|**2026-11-27**|**RELAY: Readout-Driven Early Stopping and Visual Relay for Multimodal Multi-Agent Reasoning**|Mike Zheng Shou Team|[2611.37149](http://arxiv.org/abs/2611.37149)|null|
+|**2026-11-27**|**Quantitative Motion Memory: Enabling Vision-Language Models to Measure Motion Across Videos and Time**|Dongwook Shin Team|[2611.37019](http://arxiv.org/abs/2611.37019)|null|
+|**2026-11-27**|**InstructMontage: Beat-Aware Learning for Instruction-Guided Multi-Track Video Editing**|Xin Pei Team|[2611.36998](http://arxiv.org/abs/2611.36998)|null|
+|**2026-11-27**|**One Model, Two Modes: Joint Safety Alignment for Hybrid-Thinking Vision-Language Models**|Kejiang Chen Team|[2611.36933](http://arxiv.org/abs/2611.36933)|null|
+|**2026-11-27**|**OralDetect: An Open and Unified Model Family for Multi-Modality Dental Object Detection**|Liang Zhan Team|[2611.36898](http://arxiv.org/abs/2611.36898)|**[link](https://github.com/isjinghao/OralGPT)**|
+|**2026-11-27**|**Believing Is Seeing: How Vision-Language Models Decide to Believe an Image**|Vasha DuTell Team|[2611.36891](http://arxiv.org/abs/2611.36891)|null|
+|**2026-11-27**|**HumanVQA: Human Baselines for VQA Under Controlled Viewing Conditions**|Pietro Perona Team|[2611.36878](http://arxiv.org/abs/2611.36878)|null|
+|**2026-11-27**|**ARGUS: Agentic Reasoning over Grounded, Unified Semantics for Autonomous Vehicle Networks**|Melike Erol-Kantarci Team|[2611.36793](http://arxiv.org/abs/2611.36793)|null|
+|**2026-11-27**|**Seeing Through the Feet: Vision-Supervised Proprioceptive Terrain Physics Under Occlusion**|Dinesh Manocha Team|[2611.36777](http://arxiv.org/abs/2611.36777)|null|
+|**2026-11-27**|**Beyond Majority Vote: Judge-Guided Test-Time Reinforcement Learning for Vision-Language Models**|Longin Jan Lateck Team|[2611.36766](http://arxiv.org/abs/2611.36766)|null|
+|**2026-11-26**|**ReelCodeBench: Can Frontier LLMs Edit What They Rebuild?**|Anyi Rao Team|[2611.36565](http://arxiv.org/abs/2611.36565)|**[link](https://mrakas.github.io/reelcode)**|
+|**2026-11-26**|**LesionSpeak: Segmentation-guided LoRA adaptation of a vision-language model for grounded brain MRI report generation**|Woosub Jung Team|[2611.36529](http://arxiv.org/abs/2611.36529)|null|
+|**2026-11-26**|**ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent**|Xipeng Qiu Team|[2611.36517](http://arxiv.org/abs/2611.36517)|null|
+|**2026-11-26**|**iLens: Decoding and Editing Large Language and Vision-Language Model Representations through Isolated Computation**|Mahdieh Soleymani Baghshah Team|[2611.36483](http://arxiv.org/abs/2611.36483)|null|
+|**2026-11-26**|**Beyond the Vocabulary: Interpreting Visual Tokens in Large-Scale Vision-Language Models**|Taro Watanabe Team|[2611.36461](http://arxiv.org/abs/2611.36461)|null|
+|**2026-11-26**|**CREST: Exemplar-Free Continual Adaptation of Vision-Language Models via Shared Subspace Flow Routing**|Gerard de Melo Team|[2611.36454](http://arxiv.org/abs/2611.36454)|null|
+|**2026-11-26**|**Learning to Persist in Visual Search**|Zhuang Liu Team|[2611.36436](http://arxiv.org/abs/2611.36436)|null|
+|**2026-11-26**|**SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents**|Stylianos I. Venieris Team|[2611.36290](http://arxiv.org/abs/2611.36290)|null|
 |**2026-11-25**|**Tracking Any Point with Agentic Visual Reasoning**|Zezhou Cheng Team|[2611.34943](http://arxiv.org/abs/2611.34943)|**[link](https://agentap.cs.virginia.edu)**|
 |**2026-11-25**|**Can image generation help visual reasoning? An empirical study**|Zhuang Liu Team|[2611.34935](http://arxiv.org/abs/2611.34935)|null|
 |**2026-11-25**|**Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation**|Camillo Jose Taylor Team|[2611.34915](http://arxiv.org/abs/2611.34915)|null|
@@ -10798,12 +10838,32 @@
 |**2024-04-19**|**VLP: A Survey on Vision-Language Pre-training**|Bo Xu Team|[2202.09061](http://arxiv.org/abs/2202.09061)|null|
 |**2022-10-07**|**Learning to Prompt for Vision-Language Models**|Ziwei Liu Team|[2109.01134](http://arxiv.org/abs/2109.01134)|null|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
 ## VLA
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-27**|**ZEGO: Large-Scale Egocentric Human Manipulation Video Curation from Unconstrained Web Videos**|Ruicheng Zhong Team|[2611.37282](http://arxiv.org/abs/2611.37282)|**[link](https://huggingface.co/datasets/zatt-ai/ZEGO)**|
+|**2026-11-27**|**Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation**|Luca Franco Team|[2611.37211](http://arxiv.org/abs/2611.37211)|null|
+|**2026-11-27**|**MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation**|Chao Yang Team|[2611.37034](http://arxiv.org/abs/2611.37034)|null|
+|**2026-11-27**|**Predicting Body-Part Engagement for Humanoid Loco-Manipulation**|Xuguang Lan Team|[2611.37025](http://arxiv.org/abs/2611.37025)|**[link](https://impel-humanoid.github.io/)**|
+|**2026-11-27**|**GroundedDream: Aligning Physical Dynamics in World Models for Policy Optimization**|Song Guo Team|[2611.36926](http://arxiv.org/abs/2611.36926)|null|
+|**2026-11-27**|**SAGE-3D: Semantic-Aware 3D Representations for Generalizable Vision-Language-Action Models**|Ning Ding Team|[2611.36815](http://arxiv.org/abs/2611.36815)|**[link](https://sage3d-vla.github.io/)**|
+|**2026-11-27**|**How Force Enters Matters: FiLM Conditioning for Behavior-Cloned VLA Policies**|Chanho Lee Team|[2611.36786](http://arxiv.org/abs/2611.36786)|null|
+|**2026-11-27**|**SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence**|Dongzhan Zhou Team|[2611.36784](http://arxiv.org/abs/2611.36784)|**[link](https://rui-li023.github.io/scigenesis-site)**|
+|**2026-11-26**|**MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies**|Nima Fazeli Team|[2611.36715](http://arxiv.org/abs/2611.36715)|null|
+|**2026-11-26**|**How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models**|Leonida Lumburovska Team|[2611.36676](http://arxiv.org/abs/2611.36676)|**[link](https://moreirap12.github.io/OpenWSP/)**|
+|**2026-11-26**|**LEAP: Lean as Policy for Verifiable Robot Control**|Ziwei Liu Team|[2611.36564](http://arxiv.org/abs/2611.36564)|**[link](https://lean-as-policy.github.io/)**|
+|**2026-11-26**|**Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference**|Zhiqiang Que Team|[2611.36267](http://arxiv.org/abs/2611.36267)|null|
+|**2026-11-26**|**PACE-Bench: Physical-interaction Attribution and Capability Evaluation for Vision-Language-Action Policies**|Dung D Le Team|[2611.36256](http://arxiv.org/abs/2611.36256)|null|
+|**2026-11-26**|**Grasping in the Dark with In-Hand Proximity: Integrating and Verifying a New Modality in VLAs**|Hyung-Soon Park Team|[2611.36143](http://arxiv.org/abs/2611.36143)|null|
+|**2026-11-26**|**TrailBlazer-R: Speculative Decoding for Autoregressive Vision-Language-Action Models in Robotics**|Chun Jason Xue Team|[2611.36064](http://arxiv.org/abs/2611.36064)|null|
+|**2026-11-26**|**Speculative Action Generation for World Action Models**|Xinlei Chen Team|[2611.36009](http://arxiv.org/abs/2611.36009)|**[link](https://sag-wam.github.io/)**|
+|**2026-11-26**|**Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation**|Guangtao Zhai Team|[2611.35981](http://arxiv.org/abs/2611.35981)|**[link](https://github.com/embodied-manipulation/stage-robotics)**|
+|**2026-11-26**|**Anchoring Attention in Clutter: Mask-Guided Latent Distillation for Vision-Language-Action Towards Dexterous Grasping**|Rong Xiong Team|[2611.35840](http://arxiv.org/abs/2611.35840)|null|
+|**2026-11-26**|**Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training**|Zhijie Deng Team|[2611.35793](http://arxiv.org/abs/2611.35793)|null|
+|**2026-11-26**|**AngularFM: Flow Matching on Joint Circles for Robot Manipulation**|Hui Qian Team|[2611.35721](http://arxiv.org/abs/2611.35721)|**[link](https://ttuhamg.github.io/AngularFM/)**|
 |**2026-11-25**|**Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs**|Evangelos Chatzipantazis Team|[2611.34914](http://arxiv.org/abs/2611.34914)|null|
 |**2026-11-25**|**RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies**|Dongsu Han Team|[2611.34864](http://arxiv.org/abs/2611.34864)|null|
 |**2026-11-25**|**Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents**|Ruixi Fan Team|[2611.34778](http://arxiv.org/abs/2611.34778)|null|
@@ -13250,7 +13310,7 @@
 |**2022-08-16**|**A Dataset for Interactive Vision-Language Navigation with Unknown Command Feasibility**|Bryan A. Plummer Team|[2202.02312](http://arxiv.org/abs/2202.02312)|null|
 |**2017-04-25**|**An Analysis of Action Recognition Datasets for Language and Vision Tasks**|Frank Keller Team|[1704.07129](http://arxiv.org/abs/1704.07129)|null|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
 ## Safety
 
@@ -13324,12 +13384,32 @@
 |**2026-06-02**|**VLESA: Vision-Language Embodied Safety Agent for Human Activity Monitoring**|Changliu Liu Team|[2606.03954](http://arxiv.org/abs/2606.03954)|null|
 |**2026-05-28**|**From General Vision to Reliable Traversability Estimation: Adapting Vision Foundation Models for Unstructured Outdoor Environments**|Seung-Woo Seo Team|[2605.29565](http://arxiv.org/abs/2605.29565)|null|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
 ## WAM
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-27**|**What Transfers in Navigation? Scaling Across Embodiments with Shared and Corrective Experience**|Hongbin Sun Team|[2611.37301](http://arxiv.org/abs/2611.37301)|null|
+|**2026-11-27**|**SocialDreamer: Imagining Social Futures for Individual Decision-Making**|Yunpeng Chai Team|[2611.37264](http://arxiv.org/abs/2611.37264)|null|
+|**2026-11-27**|**Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation**|Ji Pei Team|[2611.37173](http://arxiv.org/abs/2611.37173)|null|
+|**2026-11-27**|**EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization**|Wang Kang Team|[2611.37129](http://arxiv.org/abs/2611.37129)|null|
+|**2026-11-27**|**FANE: Function-Aligned Neural Engine for Rule-Consistent Video Game Simulation**|Gus Xia Team|[2611.37049](http://arxiv.org/abs/2611.37049)|null|
+|**2026-11-27**|**Predicting Body-Part Engagement for Humanoid Loco-Manipulation**|Xuguang Lan Team|[2611.37025](http://arxiv.org/abs/2611.37025)|**[link](https://impel-humanoid.github.io/)**|
+|**2026-11-27**|**World-R0: A Unified Representation for World Modeling**|Zhenjia Li Team|[2611.37003](http://arxiv.org/abs/2611.37003)|**[link](https://xmw666.github.io/world-r0-pages/)**|
+|**2026-11-27**|**Which World-Model Errors Matter for Training Language Agents?**|Wei Wu Team|[2611.36982](http://arxiv.org/abs/2611.36982)|null|
+|**2026-11-27**|**GroundedDream: Aligning Physical Dynamics in World Models for Policy Optimization**|Song Guo Team|[2611.36926](http://arxiv.org/abs/2611.36926)|null|
+|**2026-11-27**|**VolMusCo: Learning Full-Body Motion Control with Volumetric Muscles**|Libin Liu Team|[2611.36883](http://arxiv.org/abs/2611.36883)|null|
+|**2026-11-27**|**WorldOcc: A Real-Time Occupancy Simulator Towards Closed-Loop Evaluation with Diverse and Learnable Traffic Behaviors**|Xianglong Liu Team|[2611.36881](http://arxiv.org/abs/2611.36881)|null|
+|**2026-11-27**|**SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models**|Mubarak Shah Team|[2611.36798](http://arxiv.org/abs/2611.36798)|null|
+|**2026-11-27**|**SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence**|Dongzhan Zhou Team|[2611.36784](http://arxiv.org/abs/2611.36784)|**[link](https://rui-li023.github.io/scigenesis-site)**|
+|**2026-11-26**|**How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models**|Leonida Lumburovska Team|[2611.36676](http://arxiv.org/abs/2611.36676)|**[link](https://moreirap12.github.io/OpenWSP/)**|
+|**2026-11-26**|**Planning with Expected Free Energy in Learned World Models**|Bert de Vries Team|[2611.36588](http://arxiv.org/abs/2611.36588)|null|
+|**2026-11-26**|**Peeled Depth as a Unified Action Interface for Dexterous World Models**|Stefanos Zafeiriou Team|[2611.36535](http://arxiv.org/abs/2611.36535)|**[link](https://alaradirik.github.io/hoiworld/)**|
+|**2026-11-26**|**ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent**|Xipeng Qiu Team|[2611.36517](http://arxiv.org/abs/2611.36517)|null|
+|**2026-11-26**|**CamCanvas: Absolute Camera Placement in Video World Models**|Caiwen Ding Team|[2611.36476](http://arxiv.org/abs/2611.36476)|null|
+|**2026-11-26**|**Apollo World: Building Driveable Worlds at Scale**|Ze Yang Team|[2611.36445](http://arxiv.org/abs/2611.36445)|**[link](https://apollogo.com/apolloworld)**|
+|**2026-11-26**|**POINT: Robust Humanoid Tennis on Real-World Courts with Single-View Perception**|Yuexin Ma Team|[2611.36413](http://arxiv.org/abs/2611.36413)|null|
 |**2026-11-25**|**Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models**|Jackie Ma Team|[2611.34830](http://arxiv.org/abs/2611.34830)|null|
 |**2026-11-25**|**HOG-WAM: Improving Visual Robustness through Future Gradient Prediction**|Weihao Yu Team|[2611.34811](http://arxiv.org/abs/2611.34811)|**[link](https://github.com/iPPLab/HOG-WAM)**|
 |**2026-11-25**|**Was the Model Given the Right Action? Auditing and Repairing Action Interfaces in Navigation World Models**|Sejuti Rahman Team|[2611.34739](http://arxiv.org/abs/2611.34739)|null|
@@ -14428,14 +14508,17 @@
 |**2026-08-23**|**BehaviorWorldGen: Closing the Loop between Action Models and World Simulators via Controllable Behavior-Aware Structured World Generation**|Jiajun Zhu Team|[2608.22187](http://arxiv.org/abs/2608.22187)|null|
 |**2026-08-22**|**Inferring Action from Future Latent State for Robotic Manipulation**|Xiaoxue Ren Team|[2608.22067](http://arxiv.org/abs/2608.22067)|null|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
 ## Evaluation
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-26**|**ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes**|Feng Zhao Team|[2611.36206](http://arxiv.org/abs/2611.36206)|null|
+|**2026-11-25**|**RoboTrack: Point Tracking for Real-World Robotic Manipulation**|Jae Sung Park Team|[2611.35306](http://arxiv.org/abs/2611.35306)|**[link](https://robotrack.allen.ai)**|
+|**2026-11-25**|**Metric 4D Modeling for Embodied Perception**|Jakob Julian Engel Team|[2611.35119](http://arxiv.org/abs/2611.35119)|**[link](https://facebookresearch.github.io/rlr_scale4d)**|
 |**2026-11-25**|**RFW-W: Scaling Physical Asset Universes for Generative Embodied Simulation**|Chaojian Li Team|[2611.33013](http://arxiv.org/abs/2611.33013)|**[link](https://roboflywheel-com.github.io/RoboFlywheel-World/)**|
-|**2026-11-24**|**DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation**|Xuelong Li Team|[2611.32683](http://arxiv.org/abs/2611.32683)|null|
+|**2026-11-27**|**DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation**|Xuelong Li Team|[2611.32683](http://arxiv.org/abs/2611.32683)|null|
 |**2026-11-24**|**Roboclock: A Unified Benchmark for Time-Aware Robotic Intelligence**|Jishen Zhao Team|[2611.32233](http://arxiv.org/abs/2611.32233)|null|
 |**2026-11-20**|**TrajRealm: A Large-Scale Point Tracking Dataset with Diverse Dynamics**|Junting Dong Team|[2611.27136](http://arxiv.org/abs/2611.27136)|**[link](https://purplehihi.github.io/TrajRealm/)**|
 |**2026-11-20**|**RoboPRO: A Perturbation-Resilient and Obstacle-Aware Benchmark for Robotic Manipulation**|Amir Rasouli Team|[2611.26971](http://arxiv.org/abs/2611.26971)|**[link](https://robopro-bench.github.io/RoboPRO/)**|
@@ -14501,12 +14584,18 @@
 |**2026-06-10**|**Intelligent Automation for Embodied Benchmark Construction: Pipelines, Embodiments, Simulators, and Trends**|Qiang Ma Team|[2606.12207](http://arxiv.org/abs/2606.12207)|null|
 |**2026-06-10**|**World Model Self-Distillation: Training World Models to Solve General Tasks**|Paolo Favaro Team|[2606.12072](http://arxiv.org/abs/2606.12072)|null|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
 ## Robot Agent
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-27**|**EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?**|Yujia Peng Team|[2611.37053](http://arxiv.org/abs/2611.37053)|null|
+|**2026-11-27**|**SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence**|Dongzhan Zhou Team|[2611.36784](http://arxiv.org/abs/2611.36784)|**[link](https://rui-li023.github.io/scigenesis-site)**|
+|**2026-11-26**|**ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent**|Xipeng Qiu Team|[2611.36517](http://arxiv.org/abs/2611.36517)|null|
+|**2026-11-26**|**EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory**|Jiaheng Liu Team|[2611.36464](http://arxiv.org/abs/2611.36464)|null|
+|**2026-11-26**|**ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure**|Angela P. Schoellig Team|[2611.36394](http://arxiv.org/abs/2611.36394)|**[link](https://learnsyslab.github.io/artreveal/)**|
+|**2026-11-26**|**Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation**|Guangtao Zhai Team|[2611.35981](http://arxiv.org/abs/2611.35981)|**[link](https://github.com/embodied-manipulation/stage-robotics)**|
 |**2026-11-25**|**AIRIS: Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos**|He Zhang Team|[2611.34347](http://arxiv.org/abs/2611.34347)|null|
 |**2026-11-25**|**MMotion: Collaborative Cross-Scale Memory for Text-to-Motion Generation**|Lili Wang Team|[2611.33819](http://arxiv.org/abs/2611.33819)|null|
 |**2026-11-24**|**VidForce: Predicting Force-Aware Articulation by Observing Humans**|Hermann Blum Team|[2611.32967](http://arxiv.org/abs/2611.32967)|**[link](https://rafaymhddn.github.io/vidforce)**|
@@ -14751,7 +14840,7 @@
 |**2026-08-13**|**UniTexture: Cross-Task Universal Adversarial Textures for Vision-Language-Action Models**|Lei Zhu Team|[2608.13453](http://arxiv.org/abs/2608.13453)|null|
 |**2026-08-13**|**Enhancing Virtual Agents through SLMs and Edge-Computing: An Exploratory Evaluation of Think and Memory Processes**|Louis Nisiotis Team|[2608.13420](http://arxiv.org/abs/2608.13420)|null|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
 ## Robot Task Failure
 
@@ -14769,5 +14858,5 @@
 |**2023-07-10**|**Utilising Explanations to Mitigate Robot Conversational Failures**|Dimosthenis Kontogiorgos Team|[2307.04462](http://arxiv.org/abs/2307.04462)|null|
 |**2017-06-17**|**dSDiVN: a distributed Software-Defined Networking architecture for Infrastructure-less Vehicular Networks**|Samira Moussaoui Team|[1706.05536](http://arxiv.org/abs/1706.05536)|null|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
