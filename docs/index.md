@@ -2,13 +2,21 @@
 layout: default
 ---
 
-## Updated on 2026.11.30
+## Updated on 2026.12.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Manipulation
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-27**|**TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks**|Ronald Clark Team|[2611.37954](http://arxiv.org/abs/2611.37954)|**[link](https://trackcast.jacob-lin.com/)**|
+|**2026-11-27**|**CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation**|Jiaolong Yang Team|[2611.37948](http://arxiv.org/abs/2611.37948)|**[link](https://microsoft.github.io/CogACT2)**|
+|**2026-11-27**|**Sharing the Spotlight: Evaluating Robot Shadow Art in a Shared Human-Robot Environment**|Stefanie Tellex Team|[2611.37915](http://arxiv.org/abs/2611.37915)|null|
+|**2026-11-27**|**Parvulus: A 10M-Scale World Action Model for Robot Manipulation**|Yong Zhang Team|[2611.37870](http://arxiv.org/abs/2611.37870)|null|
+|**2026-11-27**|**ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision**|Yi Li Team|[2611.37854](http://arxiv.org/abs/2611.37854)|null|
+|**2026-11-27**|**Bridging Stability and Flexibility in Deformable Object Robotics Grasping across FEM, SPH and Spring-Regularized SPH Models**|John Oyekan Team|[2611.37740](http://arxiv.org/abs/2611.37740)|null|
+|**2026-11-27**|**PDM: Improved Adversarial Imitation Learning for Legged Robots via Parallel-Policy Distribution Matching**|Peng Lu Team|[2611.37622](http://arxiv.org/abs/2611.37622)|null|
+|**2026-11-27**|**How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents**|Thomas W. Malone Team|[2611.37509](http://arxiv.org/abs/2611.37509)|null|
 |**2026-11-27**|**Earth to Moon Bilateral Teleoperation for Lunar Assembly: A Unified Framework for Shared Autonomy, Skill Learning, and Telepresence**|Christian Ott Team|[2611.37248](http://arxiv.org/abs/2611.37248)|null|
 |**2026-11-27**|**Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models**|Biwei Huang Team|[2611.37247](http://arxiv.org/abs/2611.37247)|null|
 |**2026-11-27**|**Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation**|Luca Franco Team|[2611.37211](http://arxiv.org/abs/2611.37211)|null|
@@ -4204,6 +4212,19 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-27**|**CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation**|Jiaolong Yang Team|[2611.37948](http://arxiv.org/abs/2611.37948)|**[link](https://microsoft.github.io/CogACT2)**|
+|**2026-11-27**|**COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields**|Weinan Zhang Team|[2611.37941](http://arxiv.org/abs/2611.37941)|null|
+|**2026-11-27**|**Neurosymbolic disaster assessment from satellite imagery**|Jiajun Wu Team|[2611.37905](http://arxiv.org/abs/2611.37905)|**[link](https://github.com/arushig100/SIREN)**|
+|**2026-11-27**|**Rectifying Latent Dynamics inside Looped Transformers**|Yaowei Wang Team|[2611.37814](http://arxiv.org/abs/2611.37814)|null|
+|**2026-11-27**|**Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors**|Ming-Hsuan Yang Team|[2611.37798](http://arxiv.org/abs/2611.37798)|null|
+|**2026-11-27**|**Granite Docling V2: Technical Report**|Peter Staar Team|[2611.37727](http://arxiv.org/abs/2611.37727)|null|
+|**2026-11-27**|**PREP: Predictive Polymorphic Memory for Long-form Egocentric Videos**|Danda Pani Paudel Team|[2611.37686](http://arxiv.org/abs/2611.37686)|**[link](http://prep.insait.ai)**|
+|**2026-11-27**|**ANON: Asymmetric and Narrated Outward-expansion Network for Photo Composition Repair**|Yu-Lun Liu Team|[2611.37640](http://arxiv.org/abs/2611.37640)|**[link](https://brianchen1120.github.io/project/anon/)**|
+|**2026-11-27**|**GLANCE-LT: Human Planning-Aware Modelling for Long-Term Pedestrian Crossing Prediction**|Shaodi You Team|[2611.37512](http://arxiv.org/abs/2611.37512)|**[link](https://github.com/Leonardovink/GLANCE-LT-Human-Planning-Aware-Modelling-for-Long-Term-Pedestrian-Crossing-Prediction)**|
+|**2026-11-27**|**AMoRE: An agentic framework for end-to-end metamorphic testing of web applications**|Begoña Moros Valle Team|[2611.37418](http://arxiv.org/abs/2611.37418)|null|
+|**2026-11-27**|**Social Interaction Video Generation Needs a Social Plan**|Huaizu Jiang Team|[2611.37376](http://arxiv.org/abs/2611.37376)|null|
+|**2026-11-27**|**On the Design, Control, and Experimental Evaluation of a Soft, VLM-Driven Reconfigurable Shock-Absorbing Exoskeleton for UAVs**|George Nikolakopoulos Team|[2611.37358](http://arxiv.org/abs/2611.37358)|null|
+|**2026-11-27**|**Beyond Link Quality: Congestion-Aware Sequential Offloading of Robot VLM Inference over Private 5G**|Hark Yoo Team|[2611.37337](http://arxiv.org/abs/2611.37337)|null|
 |**2026-11-27**|**TARS: Extending Reinforcement Learning Gains to the Long Tail under Limited Data for Domain-Specific Visual Recognition**|Yong Man Ro Team|[2611.37281](http://arxiv.org/abs/2611.37281)|null|
 |**2026-11-27**|**PRFT: Prefix Rejection Fine-Tuning for Multimodal Reasoning Distillation**|Mike Zheng Team|[2611.37223](http://arxiv.org/abs/2611.37223)|null|
 |**2026-11-27**|**RELAY: Readout-Driven Early Stopping and Visual Relay for Multimodal Multi-Agent Reasoning**|Mike Zheng Shou Team|[2611.37149](http://arxiv.org/abs/2611.37149)|null|
@@ -10830,6 +10851,14 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-27**|**CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation**|Jiaolong Yang Team|[2611.37948](http://arxiv.org/abs/2611.37948)|**[link](https://microsoft.github.io/CogACT2)**|
+|**2026-11-27**|**Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving**|Marco Pavone Team|[2611.37909](http://arxiv.org/abs/2611.37909)|null|
+|**2026-11-27**|**ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision**|Yi Li Team|[2611.37854](http://arxiv.org/abs/2611.37854)|null|
+|**2026-11-27**|**Metric-VLA: Closing the Loop Between 3D Object Pose and Action**|Benjamin Busam Team|[2611.37830](http://arxiv.org/abs/2611.37830)|**[link](https://colin-de.github.io/Metric-VLA/)**|
+|**2026-11-27**|**Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots**|Zhihui Li Team|[2611.37799](http://arxiv.org/abs/2611.37799)|null|
+|**2026-11-27**|**Reinforcement Learning for VLAs Requires Updating Only a Single Layer**|Shanghang Zhang Team|[2611.37735](http://arxiv.org/abs/2611.37735)|null|
+|**2026-11-27**|**How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents**|Thomas W. Malone Team|[2611.37509](http://arxiv.org/abs/2611.37509)|null|
+|**2026-11-27**|**CoDex: Coordinated Decentralized Diffusion Policies with Semantic-Kinematic Affordances for Bimanual Manipulation**|Roya Firoozi Team|[2611.37396](http://arxiv.org/abs/2611.37396)|null|
 |**2026-11-27**|**ZEGO: Large-Scale Egocentric Human Manipulation Video Curation from Unconstrained Web Videos**|Ruicheng Zhong Team|[2611.37282](http://arxiv.org/abs/2611.37282)|**[link](https://huggingface.co/datasets/zatt-ai/ZEGO)**|
 |**2026-11-27**|**Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation**|Luca Franco Team|[2611.37211](http://arxiv.org/abs/2611.37211)|null|
 |**2026-11-27**|**MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation**|Chao Yang Team|[2611.37034](http://arxiv.org/abs/2611.37034)|null|
@@ -13372,6 +13401,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-27**|**Mundo: Towards Customizable World Models**|Chen Change Loy Team|[2611.37932](http://arxiv.org/abs/2611.37932)|**[link](https://mundo-world-model.github.io/)**|
+|**2026-11-27**|**Parvulus: A 10M-Scale World Action Model for Robot Manipulation**|Yong Zhang Team|[2611.37870](http://arxiv.org/abs/2611.37870)|null|
+|**2026-11-27**|**ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision**|Yi Li Team|[2611.37854](http://arxiv.org/abs/2611.37854)|null|
+|**2026-11-27**|**M-WAM: Motion-Centric World Action Model**|Xinchao Wang Team|[2611.37674](http://arxiv.org/abs/2611.37674)|null|
+|**2026-11-27**|**LaGarNet: Latent World Models for Quasi-Static Pick-and-Place Garment Flattening**|Kasim Terzic Team|[2611.37632](http://arxiv.org/abs/2611.37632)|null|
+|**2026-11-27**|**Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics**|Juan Pino Team|[2611.37579](http://arxiv.org/abs/2611.37579)|null|
+|**2026-11-27**|**How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents**|Thomas W. Malone Team|[2611.37509](http://arxiv.org/abs/2611.37509)|null|
+|**2026-11-27**|**PseudoWorld: 3D Pseudo-Supervision for Semantic Occupancy World Models**|Abhinav Valada Team|[2611.37459](http://arxiv.org/abs/2611.37459)|null|
+|**2026-11-27**|**CMC-WAM: Causal Mechanism Coupling for World Action Models**|Wenwen Qiang Team|[2611.37450](http://arxiv.org/abs/2611.37450)|null|
+|**2026-11-27**|**MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory**|Lu Sheng Team|[2611.37359](http://arxiv.org/abs/2611.37359)|**[link](https://dantargaryen.github.io/memorenderer-project-page/)**|
 |**2026-11-27**|**What Transfers in Navigation? Scaling Across Embodiments with Shared and Corrective Experience**|Hongbin Sun Team|[2611.37301](http://arxiv.org/abs/2611.37301)|null|
 |**2026-11-27**|**SocialDreamer: Imagining Social Futures for Individual Decision-Making**|Yunpeng Chai Team|[2611.37264](http://arxiv.org/abs/2611.37264)|null|
 |**2026-11-27**|**Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation**|Ji Pei Team|[2611.37173](http://arxiv.org/abs/2611.37173)|null|
@@ -14568,6 +14607,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-27**|**Energy-Efficient Mobile Embodied Agent Network (MEAN) over Wireless Communications**|Zhaoyang Zhang Team|[2611.37675](http://arxiv.org/abs/2611.37675)|null|
 |**2026-11-27**|**EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?**|Yujia Peng Team|[2611.37053](http://arxiv.org/abs/2611.37053)|null|
 |**2026-11-27**|**SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence**|Dongzhan Zhou Team|[2611.36784](http://arxiv.org/abs/2611.36784)|**[link](https://rui-li023.github.io/scigenesis-site)**|
 |**2026-11-26**|**ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent**|Xipeng Qiu Team|[2611.36517](http://arxiv.org/abs/2611.36517)|null|
