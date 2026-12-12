@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.11
+## Updated on 2026.12.12
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Manipulation
@@ -4325,6 +4325,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding**|Danda Pani Paudel Team|[2612.17323](http://arxiv.org/abs/2612.17323)|**[link](https://insait-institute.github.io/EvidenceThinker/)**|
 |**2026-12-10**|**Natural Emergence of Cross-Modal Features in VLM Residual Streams**|Kristian Kersting Team|[2612.17128](http://arxiv.org/abs/2612.17128)|null|
 |**2026-12-10**|**Detective Eyes: Environment-Responsive Narrative Interfaces that Turn Looking into Storytelling**|Yoshio Ishiguro Team|[2612.17120](http://arxiv.org/abs/2612.17120)|null|
 |**2026-12-10**|**CaL-VCD: Candidate-Aware Localized Visual Contrastive Decoding for Hallucination Mitigation**|Xinqi Fan Team|[2612.16828](http://arxiv.org/abs/2612.16828)|**[link](https://github.com/mm-air/CaL-VCD)**|
@@ -13753,6 +13754,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids**|Lingjie Liu Team|[2612.17317](http://arxiv.org/abs/2612.17317)|**[link](https://canonmimic.github.io)**|
 |**2026-12-10**|**Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead**|Dawid Rymarczyk Team|[2612.17284](http://arxiv.org/abs/2612.17284)|null|
 |**2026-12-10**|**Understanding and Harnessing Latent Knowledge in Large Foundation Models**|Tat-Seng Chua Team|[2612.17246](http://arxiv.org/abs/2612.17246)|null|
 |**2026-12-10**|**Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation**|Shizhou Zhang Team|[2612.17206](http://arxiv.org/abs/2612.17206)|null|
