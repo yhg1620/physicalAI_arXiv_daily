@@ -19,6 +19,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-23**|**PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning**|Anpei Chen Team|[2612.39576](http://arxiv.org/abs/2612.39576)|**[link](https://peppasaur.github.io/PrintTac/)**|
 |**2026-12-23**|**Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation**|Qiuguo Zhu Team|[2612.39328](http://arxiv.org/abs/2612.39328)|**[link](https://oionus.github.io/brc)**|
 |**2026-12-23**|**Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning**|Yufeng Yue Team|[2612.39232](http://arxiv.org/abs/2612.39232)|**[link](https://ducksq-bit.github.io/DIG-website/)**|
 |**2026-12-23**|**MARPLE: Large Language Models Are Scalable Robot Policy Learners**|Kai Chen Team|[2612.39169](http://arxiv.org/abs/2612.39169)|null|
@@ -4523,6 +4524,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-23**|**SPAR: Learning VLM Risk from Structured Peer Agreement**|Haoze Zhao Team|[2612.39637](http://arxiv.org/abs/2612.39637)|null|
+|**2026-12-23**|**Glassmaker: Reconstructing Complex Transparent Objects From Images**|Dylan Campbell Team|[2612.39476](http://arxiv.org/abs/2612.39476)|**[link](https://yueyin27.github.io/glassmaker-page/)**|
+|**2026-12-23**|**SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation**|Lei Zhu Team|[2612.39464](http://arxiv.org/abs/2612.39464)|**[link](https://github.com/script-Yang/SegScale)**|
 |**2026-12-23**|**BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models**|Feng Su Team|[2612.39449](http://arxiv.org/abs/2612.39449)|null|
 |**2026-12-23**|**Inthanon OCR: Thai Document and Handwriting Recognition with a 0.85B-Parameter Model**|Saksorn Ruangtanusak Team|[2612.39360](http://arxiv.org/abs/2612.39360)|**[link](https://huggingface.co/Mahasamut-Lab/inthanon-ocr-th)**|
 |**2026-12-23**|**NIFS: Neuro-Inspired Interpretable Image-to-fMRI Synthesis via Semantic Probes**|Jingyong Su Team|[2612.39262](http://arxiv.org/abs/2612.39262)|null|
@@ -14354,6 +14358,13 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-23**|**MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula**|Pieter Abbeel Team|[2612.39768](http://arxiv.org/abs/2612.39768)|null|
+|**2026-12-23**|**SolarWM-Lite: Less Is More for Interactive World Models**|Li Jiang Team|[2612.39765](http://arxiv.org/abs/2612.39765)|null|
+|**2026-12-23**|**Interpretable Speaker Verification via a Structured Speaker World Model**|Ahmed Aly Team|[2612.39660](http://arxiv.org/abs/2612.39660)|null|
+|**2026-12-23**|**The Geometry of Action-Induced Change in World Models**|Lu Cheng Team|[2612.39633](http://arxiv.org/abs/2612.39633)|null|
+|**2026-12-23**|**Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks**|Haoyi Zhang Team|[2612.39582](http://arxiv.org/abs/2612.39582)|null|
+|**2026-12-23**|**WorldVerse: Any Views To Compose, One World To Traverse**|Zhaoxiang Zhang Team|[2612.39578](http://arxiv.org/abs/2612.39578)|**[link](https://world-verse.github.io)**|
+|**2026-12-23**|**FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation**|Renjing Xu Team|[2612.39492](http://arxiv.org/abs/2612.39492)|**[link](https://fastwhirl.github.io/)**|
 |**2026-12-23**|**MV-JEPA: A World Model for Planning across Observation Conditions**|Qingfeng Liu Team|[2612.39254](http://arxiv.org/abs/2612.39254)|**[link](https://github.com/Qingfeng-Liu/MV-JEPA)**|
 |**2026-12-23**|**Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents**|Zuxuan Wu Team|[2612.39252](http://arxiv.org/abs/2612.39252)|**[link](https://robbyant-research.github.io/Ego2Dex/)**|
 |**2026-12-23**|**DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models**|Zhipeng Zhang Team|[2612.39173](http://arxiv.org/abs/2612.39173)|null|
@@ -15846,7 +15857,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-12-22**|**RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents**|Jiaxing Huang Team|[2612.37516](http://arxiv.org/abs/2612.37516)|**[link](https://xwzhang221.github.io/RUA-Arena/)**|
+|**2026-12-23**|**RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents**|Jiaxing Huang Team|[2612.37516](http://arxiv.org/abs/2612.37516)|**[link](https://xwzhang221.github.io/RUA-Arena/)**|
 |**2026-12-21**|**RoboNemesis: Active Testing of Agentic Robotics**|David Hsu Team|[2612.35259](http://arxiv.org/abs/2612.35259)|null|
 |**2026-12-21**|**When Visual Signals Fade: Detecting Failures in Vision-Language-Action Models**|Ping Luo Team|[2612.35168](http://arxiv.org/abs/2612.35168)|null|
 |**2026-12-21**|**PILOT: Parallel Domain Critics for Efficient Online Multitask Reinforcement Learning across Robots**|Huajie Shao Team|[2612.34892](http://arxiv.org/abs/2612.34892)|null|
