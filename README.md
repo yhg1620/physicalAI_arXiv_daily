@@ -19,6 +19,11 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-29**|**CompWorld: Compositional Action Control for Video World Models**|Xihui Liu Team|[2612.46951](http://arxiv.org/abs/2612.46951)|null|
+|**2026-12-29**|**RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents**|Siheng Chen Team|[2612.46910](http://arxiv.org/abs/2612.46910)|null|
+|**2026-12-29**|**RegICL: In-Context Robot Learning with Region-Level Retrieval**|Zezhi Tang Team|[2612.46574](http://arxiv.org/abs/2612.46574)|null|
+|**2026-12-29**|**CharmHand: Camera-Space Hand Reconstruction via Anatomical Region Modeling**|Jia-Wang Bian Team|[2612.46540](http://arxiv.org/abs/2612.46540)|null|
+|**2026-12-29**|**DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding**|Yu Yin Team|[2612.46521](http://arxiv.org/abs/2612.46521)|null|
 |**2026-12-29**|**Data Poisoning That Accelerates Hardware Fatigue in Data-Centric Robot Learning**|Kimin Lee Team|[2612.46278](http://arxiv.org/abs/2612.46278)|null|
 |**2026-12-29**|**Code-Guided Policy Learning**|Hongyang Du Team|[2612.46251](http://arxiv.org/abs/2612.46251)|null|
 |**2026-12-29**|**RoBOReL: Bayes Optimal Offline Meta Reinforcement Learning for Robotic Manipulation**|Aviv Tamar Team|[2612.46184](http://arxiv.org/abs/2612.46184)|null|
@@ -4583,6 +4588,15 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-29**|**WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations**|Yunsung Lee Team|[2612.47164](http://arxiv.org/abs/2612.47164)|**[link](https://worv-ai.github.io/worv-0)**|
+|**2026-12-29**|**Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med**|Jia Zou Team|[2612.47157](http://arxiv.org/abs/2612.47157)|null|
+|**2026-12-29**|**Grounding Video Understanding in 4D Motion Evidence**|Heng Ji Team|[2612.47136](http://arxiv.org/abs/2612.47136)|null|
+|**2026-12-29**|**Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution**|Ersha Li Team|[2612.47016](http://arxiv.org/abs/2612.47016)|null|
+|**2026-12-29**|**Hidden in the Picture: Can Agents Secretly Communicate Through Images?**|Pasquale Minervini Team|[2612.46990](http://arxiv.org/abs/2612.46990)|null|
+|**2026-12-29**|**RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents**|Siheng Chen Team|[2612.46910](http://arxiv.org/abs/2612.46910)|null|
+|**2026-12-29**|**TopoBound: From Pixel Proximity to Path Topology for Vision-Language Reasoning on Dense Maps**|Pengyang Wang Team|[2612.46826](http://arxiv.org/abs/2612.46826)|null|
+|**2026-12-29**|**DuoRUA: Full-Duplex Human-Robot Interaction While Acting**|Yan Wang Team|[2612.46803](http://arxiv.org/abs/2612.46803)|null|
+|**2026-12-29**|**A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results**|Kyong Hwan Jin Team|[2612.46500](http://arxiv.org/abs/2612.46500)|null|
 |**2026-12-29**|**Clarify Before You Edit: Resolving Ambiguity in Intent-Aligned Image Editing**|Luis Figueroa Team|[2612.46362](http://arxiv.org/abs/2612.46362)|null|
 |**2026-12-29**|**Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation**|Han Cai Team|[2612.46308](http://arxiv.org/abs/2612.46308)|**[link](https://robota-ai.github.io/robota-pd/)**|
 |**2026-12-29**|**Deixis: Following Counterfactual Robot Instructions through Two Points**|Jianguo Qiu Team|[2612.46275](http://arxiv.org/abs/2612.46275)|**[link](https://jinzijie-bupt.github.io/Deixis/)**|
@@ -11676,6 +11690,11 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-29**|**When and How to Apply Visual Instructions for Vision-Language-Action Models**|Mateusz Wyszyński Team|[2612.46896](http://arxiv.org/abs/2612.46896)|null|
+|**2026-12-29**|**Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations**|Ziying Song Team|[2612.46774](http://arxiv.org/abs/2612.46774)|null|
+|**2026-12-29**|**RegICL: In-Context Robot Learning with Region-Level Retrieval**|Zezhi Tang Team|[2612.46574](http://arxiv.org/abs/2612.46574)|null|
+|**2026-12-29**|**DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding**|Yu Yin Team|[2612.46521](http://arxiv.org/abs/2612.46521)|null|
+|**2026-12-29**|**When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models**|Cheng Deng Team|[2612.46477](http://arxiv.org/abs/2612.46477)|null|
 |**2026-12-29**|**Deixis: Following Counterfactual Robot Instructions through Two Points**|Jianguo Qiu Team|[2612.46275](http://arxiv.org/abs/2612.46275)|**[link](https://jinzijie-bupt.github.io/Deixis/)**|
 |**2026-12-29**|**AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving**|Zhiyong Cui Team|[2612.46243](http://arxiv.org/abs/2612.46243)|null|
 |**2026-12-29**|**BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications**|Tiejun Huang Team|[2612.46224](http://arxiv.org/abs/2612.46224)|null|
@@ -14557,6 +14576,10 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-29**|**WorldBind: Surfel-Anchored Memory for Persistent World Generation**|Xiang Bai Team|[2612.47186](http://arxiv.org/abs/2612.47186)|**[link](https://jarrentwu1031.github.io/WorldBind)**|
+|**2026-12-29**|**PixelWorld: Physically Consistent Video Generation with Pixel Programming**|Weiyang Liu Team|[2612.47147](http://arxiv.org/abs/2612.47147)|**[link](https://spherelab.ai/PixelWorld)**|
+|**2026-12-29**|**ATLAS: Per-Terminal Agentic Uplink Scheduling for LEO Direct-to-Satellite IoT**|Adnan Shahid Team|[2612.47128](http://arxiv.org/abs/2612.47128)|**[link](https://atlassat.github.io)**|
+|**2026-12-29**|**PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State**|Jiwen Lu Team|[2612.47118](http://arxiv.org/abs/2612.47118)|**[link](https://haowensun-me.github.io/panoexchange)**|
 |**2026-12-29**|**MixWorld: Sim-and-Real Co-Training for Robotic World Models**|Dhruv Shah Team|[2612.47093](http://arxiv.org/abs/2612.47093)|null|
 |**2026-12-29**|**Discovering Efficient Formulas from Code World Models**|Hao Sun Team|[2612.47064](http://arxiv.org/abs/2612.47064)|null|
 |**2026-12-29**|**ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling**|Guangrun Wang Team|[2612.46953](http://arxiv.org/abs/2612.46953)|null|
@@ -16144,6 +16167,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-29**|**Selection Regret: Validating Automatic Evaluators for Robot Policies**|Senem Velipasalar Team|[2612.47170](http://arxiv.org/abs/2612.47170)|**[link](https://github.com/dongdongbh/selection-regret)**|
 |**2026-12-25**|**From Trial Counts to Evidence: Effective Sample Sizes and a Reporting Standard for Real-Robot VLA Benchmarks**|Zimo Li Team|[2612.41997](http://arxiv.org/abs/2612.41997)|null|
 |**2026-12-23**|**RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents**|Jiaxing Huang Team|[2612.37516](http://arxiv.org/abs/2612.37516)|**[link](https://xwzhang221.github.io/RUA-Arena/)**|
 |**2026-12-21**|**RoboNemesis: Active Testing of Agentic Robotics**|David Hsu Team|[2612.35259](http://arxiv.org/abs/2612.35259)|null|
