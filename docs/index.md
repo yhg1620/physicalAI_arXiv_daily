@@ -9,6 +9,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**GraphSim: A Library for GNN-based Rigid-Body Physics Prediction**|Martin Atzmueller Team|[2612.49119](http://arxiv.org/abs/2612.49119)|null|
 |**2026-12-30**|**Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation**|Shuicheng Yan Team|[2612.48815](http://arxiv.org/abs/2612.48815)|**[link](https://dual-sim-project.github.io/)**|
 |**2026-12-30**|**VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code**|Xiao He Team|[2612.48731](http://arxiv.org/abs/2612.48731)|null|
 |**2026-12-30**|**ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation**|Si Liu Team|[2612.48670](http://arxiv.org/abs/2612.48670)|null|
@@ -4590,6 +4591,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**RestoreJev: Learning Agentic Image Restoration with System One Decisions**|Lei Zhu Team|[2612.49100](http://arxiv.org/abs/2612.49100)|**[link](https://w2genai-lab.github.io/RestoreJev/)**|
+|**2026-12-30**|**Judge the Image, Not the Words: Label-Free Self-Distillation against Text Bias in VLM Quality Judges**|Weisi Lin Team|[2612.49023](http://arxiv.org/abs/2612.49023)|null|
+|**2026-12-30**|**Automated Pre-Inspection of Building Energy Efficiency from Street-View Imagery**|Yuandong Pan Team|[2612.48949](http://arxiv.org/abs/2612.48949)|null|
 |**2026-12-30**|**PAMPA: Photos And Multilingual Polygon Annotations**|Diego Marcos Team|[2612.48898](http://arxiv.org/abs/2612.48898)|null|
 |**2026-12-30**|**Who Decides the Next Move? Phase-Aware Decision Allocation for Efficient Robot-Use Agents**|Tianrui Li Team|[2612.48877](http://arxiv.org/abs/2612.48877)|null|
 |**2026-12-30**|**ArtEmotion-28: A 28-Language Benchmark for Culture-Dependent Emotion in Vision and Language**|Shamsuddeen Hassan Muhammad Team|[2612.48866](http://arxiv.org/abs/2612.48866)|null|
@@ -14605,6 +14609,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning**|Raffaello D'Andrea Team|[2612.49114](http://arxiv.org/abs/2612.49114)|**[link](https://thomasbi.me/qmimic)**|
 |**2026-12-30**|**Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation**|Shuicheng Yan Team|[2612.48815](http://arxiv.org/abs/2612.48815)|**[link](https://dual-sim-project.github.io/)**|
 |**2026-12-30**|**Towards Consistent Joint Visual-Trajectory Prediction for Surgical World Modeling**|Qingbiao Li Team|[2612.48805](http://arxiv.org/abs/2612.48805)|null|
 |**2026-12-30**|**COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy**|Yutaka Matsuo Team|[2612.48739](http://arxiv.org/abs/2612.48739)|null|
