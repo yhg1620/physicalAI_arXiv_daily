@@ -4602,6 +4602,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**SLIDE: Semantic Layout Information Decodability and Evolution in Vision-Language Models for Document Understanding**|Mohamed Cheriet Team|[2612.51009](http://arxiv.org/abs/2612.51009)|null|
 |**2026-12-31**|**Splice: Vision-Language Models Share Perception, Not Reasoning**|Jingtong Hu Team|[2612.50862](http://arxiv.org/abs/2612.50862)|null|
 |**2026-12-31**|**LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees**|Katsushi Ikeuchi Team|[2612.50728](http://arxiv.org/abs/2612.50728)|null|
 |**2026-12-31**|**TaskJev: Streaming Execution Monitoring for Hierarchical Robotic Agents**|Yi Wang Team|[2612.50648](http://arxiv.org/abs/2612.50648)|null|
@@ -11745,6 +11746,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers**|Chenyang Si Team|[2612.51119](http://arxiv.org/abs/2612.51119)|null|
+|**2026-12-31**|**Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms**|Jimmy Ba Team|[2612.51061](http://arxiv.org/abs/2612.51061)|null|
+|**2026-12-31**|**CFG-DAgger: Learning from Corrections, Steering Away from Mistakes**|Jie Hu Team|[2612.51021](http://arxiv.org/abs/2612.51021)|null|
 |**2026-12-31**|**LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees**|Katsushi Ikeuchi Team|[2612.50728](http://arxiv.org/abs/2612.50728)|null|
 |**2026-12-31**|**StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies**|Xuji Zhang Team|[2612.50662](http://arxiv.org/abs/2612.50662)|null|
 |**2026-12-31**|**Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes**|Alexander Heinecke Team|[2612.50598](http://arxiv.org/abs/2612.50598)|null|
@@ -14655,6 +14659,13 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene**|Yu-Xiong Wang Team|[2612.51197](http://arxiv.org/abs/2612.51197)|null|
+|**2026-12-31**|**DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models**|Jiayuan Mao Team|[2612.51192](http://arxiv.org/abs/2612.51192)|**[link](https://projects.thelabone.org/dreamone/)**|
+|**2026-12-31**|**LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models**|Pieter Simoens Team|[2612.51122](http://arxiv.org/abs/2612.51122)|null|
+|**2026-12-31**|**Modeling Longitudinal Patient States with an EHR World Model**|Chaoyi Wu Team|[2612.51114](http://arxiv.org/abs/2612.51114)|null|
+|**2026-12-31**|**Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms**|Jimmy Ba Team|[2612.51061](http://arxiv.org/abs/2612.51061)|null|
+|**2026-12-31**|**Where Do World Action Models Read Language? Instructions Reach the Action Through Video Tokens**|Dong Huang Team|[2612.51037](http://arxiv.org/abs/2612.51037)|null|
+|**2026-12-31**|**When Does Prediction Help Planning? A Survey of World Models for Language Agents**|Soumik Bhattacharjee Team|[2612.51004](http://arxiv.org/abs/2612.51004)|null|
 |**2026-12-31**|**Reversed Action Effects in Driving World Models**|Jewel Benny Team|[2612.50937](http://arxiv.org/abs/2612.50937)|null|
 |**2026-12-31**|**PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies**|Guofa Li Team|[2612.50734](http://arxiv.org/abs/2612.50734)|null|
 |**2026-12-31**|**L $^2$ WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation**|Chang-Hyun Kim Team|[2612.50474](http://arxiv.org/abs/2612.50474)|null|
@@ -16278,6 +16289,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement**|Shangding Gu Team|[2612.50975](http://arxiv.org/abs/2612.50975)|null|
 |**2026-12-31**|**FloorScape: Rich and Faithful 3D Indoor Scene Generation from Floorplans**|Songan Zhang Team|[2612.50221](http://arxiv.org/abs/2612.50221)|null|
 |**2026-12-29**|**Selection Regret: Validating Automatic Evaluators for Robot Policies**|Senem Velipasalar Team|[2612.47170](http://arxiv.org/abs/2612.47170)|**[link](https://github.com/dongdongbh/selection-regret)**|
 |**2026-12-25**|**From Trial Counts to Evidence: Effective Sample Sizes and a Reporting Standard for Real-Robot VLA Benchmarks**|Zimo Li Team|[2612.41997](http://arxiv.org/abs/2612.41997)|null|
